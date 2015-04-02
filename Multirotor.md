@@ -1,0 +1,1 @@
+We are using a Pixhawk 4 with mavlink radios. [Roscopter](https://github.com/ElizabethDuncan/roscopter) handles communication across the mavlink radios, and exposes a ROS interface to send and receive that data. We are using the [arl-scope repository] (https://github.com/hboortz/arl-scope) for running autonomous flight paths.
