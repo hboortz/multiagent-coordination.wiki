@@ -10,3 +10,6 @@ In order to send a
 `100%100`
 
 `nc -vu 192.168.17.150 7070 < test_udp.txt`
+
+In order to receive data from the GPS
+`nc -ulv 61557`
