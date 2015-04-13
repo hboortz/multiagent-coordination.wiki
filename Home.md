@@ -13,3 +13,5 @@ In order to send a
 
 In order to receive data from the GPS
 `nc -ulv 61557`
+
+In order to connect via remote server from Ubuntu to the trackbot, download Remmina Remote Desktop Client. Connect to the trackbot computer by creating a new connection, inputting the IP address 192.168.17.150 and the username and password of the trackbot. In the advanced settings, change the security from "Negotiable" to "RDP". 
